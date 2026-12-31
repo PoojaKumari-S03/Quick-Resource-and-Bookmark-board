@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Resource &amp Bookmark Board</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Quick Resource &amp Bookmark Board</h1>
+      <button id="copy-json-btn" class="btn btn-secondary">Copy JSON</button>
+    </header>
+    <section class="panel" aria-label="Add new resource">
+      <form id="resource-form" class="resource-form">
+        <div class="field">
+          <label for="title-input">Title</label>
+          <input type="text" id="title-input" name="title" placeholder="Add title...." required>
+        </div>
+        <div class="field">
+          <label for="category-input">Category</label>
+            <select id="category-input" name="category">
+              <option value="docs">Docs</option>
+              <option value="practice">Practice</option>
+              <option value="interview">Interview</option>
+            </select>
+        </div>
+        <button type="submit"class="btn btn-primary">Add Resource</button>
+      </form>
+    </section>
+    <section class="toolbar" aria-label="search snd filter">
+      <input type="search" id="search-input" placeholder="Search Filter" aria-label="search resources">
+      <div class="filter-pills" role="group" aria-label="category-filter">
+        <button class="pill-is-active" data
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
